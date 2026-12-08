@@ -36,7 +36,7 @@ const getBig5s = async (req, res, next) => {
 
 const getBig5all = async (req, res, next) => {
 
-    const uri = "mongodb+srv://234274:234274@big5-owii7.mongodb.net/test?retryWrites=true&w=majority";
+    const uri = process.env.MONGODB_URI || url;
     const client = new MongoClient(uri, { useNewUrlParser: true });
 
 
